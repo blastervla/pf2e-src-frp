@@ -1,0 +1,17 @@
+{
+  "pack": {
+    "key": "pf2e-src-frp",
+    "title": "PF2e Source Bundle: FRP",
+    "description": "PF2e source-series bundle for Fists of the Ruby Phoenix Player's Guide, Fists of the Ruby Phoenix #1: Despair on Danger Island, Fists of the Ruby Phoenix #2: Ready? Fight!, Fists of the Ruby Phoenix #3: King of the Mountain.",
+    "sources": [
+      "frp0",
+      "frp1",
+      "frp2",
+      "frp3"
+    ]
+  },
+  "counts": {
+    "resource_instances": 185,
+    "source_instances": 4
+  }
+}

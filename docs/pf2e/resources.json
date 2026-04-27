@@ -1,0 +1,1138 @@
+{
+  "resources": [
+    {
+      "id": "rejuvenating_flames__frp3_",
+      "name": "Rejuvenating Flames",
+      "path": "resources/spell_rejuvenating_flames_frp3.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "shino_hakusa__frp2_",
+      "name": "Shino Hakusa",
+      "path": "resources/monster_shino_hakusa_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "wronged_monks_wrath__frp1_",
+      "name": "Wronged Monk's Wrath",
+      "path": "resources/spell_wronged_monk_s_wrath_frp1.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "halspin_the_stung__frp2_",
+      "name": "Halspin the Stung",
+      "path": "resources/monster_halspin_the_stung_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "feat_maneuvering_spell__frp2_",
+      "name": "Maneuvering Spell",
+      "path": "resources/feat_maneuvering_spell_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "nai_yan_fei__frp1_",
+      "name": "Nai Yan Fei",
+      "path": "resources/monster_nai_yan_fei_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "greater_swapping_stone__frp1_",
+      "name": "Greater Swapping Stone",
+      "path": "resources/item_greater_swapping_stone_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:33.870457+00:00"
+    },
+    {
+      "id": "feat_beneath_notice__frp2_",
+      "name": "Beneath Notice",
+      "path": "resources/feat_beneath_notice_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "jaiban__frp1_",
+      "name": "Jaiban",
+      "path": "resources/monster_jaiban_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "yarrika_mulandez__frp2_",
+      "name": "Yarrika Mulandez",
+      "path": "resources/monster_yarrika_mulandez_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "syu_tak_nwa__frp3_",
+      "name": "Syu Tak-nwa",
+      "path": "resources/monster_syu_tak_nwa_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "feat_shift_spell__frp2_",
+      "name": "Shift Spell",
+      "path": "resources/feat_shift_spell_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "angoyang__frp2_",
+      "name": "Angoyang",
+      "path": "resources/monster_angoyang_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "ji_yook__frp1_",
+      "name": "Ji-yook",
+      "path": "resources/monster_ji_yook_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "flying_mountain_kaminari__frp3_",
+      "name": "Flying Mountain Kaminari",
+      "path": "resources/monster_flying_mountain_kaminari_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "drake_courser__frp2_",
+      "name": "Drake Courser",
+      "path": "resources/monster_drake_courser_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "wind_and_fire_wheel__frp2_",
+      "name": "Wind and Fire Wheel",
+      "path": "resources/weapon_wind_and_fire_wheel_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "spinel_leviathan_syndara__frp3_",
+      "name": "Spinel Leviathan Syndara",
+      "path": "resources/monster_spinel_leviathan_syndara_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "feat_golden_league_xun_dedication__frp2_",
+      "name": "Golden League Xun Dedication",
+      "path": "resources/feat_golden_league_xun_dedication_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_vitality_manipulating_stance__frp3_",
+      "name": "Vitality-manipulating Stance",
+      "path": "resources/feat_vitality_manipulating_stance_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "anugobu_apprentice__frp1_",
+      "name": "Anugobu Apprentice",
+      "path": "resources/monster_anugobu_apprentice_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "melodic_squall__frp2_",
+      "name": "Melodic Squall",
+      "path": "resources/monster_melodic_squall_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "feat_butterfly_s_sting__frp1_",
+      "name": "Butterfly's Sting",
+      "path": "resources/feat_butterfly_s_sting_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_heart_of_the_kaiju__frp3_",
+      "name": "Heart of the Kaiju",
+      "path": "resources/feat_heart_of_the_kaiju_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "yabin_the_just__frp1_",
+      "name": "Yabin the Just",
+      "path": "resources/monster_yabin_the_just_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "spirit_turtle__frp3_",
+      "name": "Spirit Turtle",
+      "path": "resources/monster_spirit_turtle_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "feat_sixth_pillar_dedication__frp2_",
+      "name": "Sixth Pillar Dedication",
+      "path": "resources/feat_sixth_pillar_dedication_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_time_dilation_cascade__frp3_",
+      "name": "Time Dilation Cascade",
+      "path": "resources/feat_time_dilation_cascade_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "kun__frp2_",
+      "name": "Kun",
+      "path": "resources/monster_kun_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "ruby_phoenix_fanatic__frp0_",
+      "name": "Ruby Phoenix Fanatic",
+      "path": "resources/background_ruby_phoenix_fanatic_frp0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "lesser_swapping_stone__frp1_",
+      "name": "Lesser Swapping Stone",
+      "path": "resources/item_lesser_swapping_stone_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:33.869892+00:00"
+    },
+    {
+      "id": "dancing_night_parade__frp3_",
+      "name": "Dancing Night Parade",
+      "path": "resources/monster_dancing_night_parade_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "butterfly_blade__frp1_",
+      "name": "Butterfly Blade",
+      "path": "resources/archetype_butterfly_blade_frp1.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "ran_to__frp2_",
+      "name": "Ran-to",
+      "path": "resources/monster_ran_to_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "akila_stormheel__frp2_",
+      "name": "Akila Stormheel",
+      "path": "resources/monster_akila_stormheel_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "blue_viper__frp1_",
+      "name": "Blue Viper",
+      "path": "resources/monster_blue_viper_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "sigbin__frp1_",
+      "name": "Sigbin",
+      "path": "resources/monster_sigbin_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "feat_electric_counter__frp2_",
+      "name": "Electric Counter",
+      "path": "resources/feat_electric_counter_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_deadly_butterfly__frp1_",
+      "name": "Deadly Butterfly",
+      "path": "resources/feat_deadly_butterfly_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "golden_league_xun__frp2_",
+      "name": "Golden League Xun",
+      "path": "resources/archetype_golden_league_xun_frp2.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "arms_of_balance__frp2_",
+      "name": "Arms of Balance",
+      "path": "resources/monster_arms_of_balance_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "feat_reach_beyond__frp1_",
+      "name": "Reach Beyond",
+      "path": "resources/feat_reach_beyond_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "shroud_of_flame__frp3_",
+      "name": "Shroud of Flame",
+      "path": "resources/spell_shroud_of_flame_frp3.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "shino_hakusa__frp3_",
+      "name": "Shino Hakusa",
+      "path": "resources/monster_shino_hakusa_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "feat_six_pillars_stance__frp2_",
+      "name": "Six Pillars Stance",
+      "path": "resources/feat_six_pillars_stance_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "inmyeonjo__frp3_",
+      "name": "Inmyeonjo",
+      "path": "resources/monster_inmyeonjo_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "takatorra__frp2_",
+      "name": "Takatorra",
+      "path": "resources/monster_takatorra_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "ghost_eater__frp1_",
+      "name": "Ghost Eater",
+      "path": "resources/archetype_ghost_eater_frp1.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "lantondo__frp2_",
+      "name": "Lantondo",
+      "path": "resources/monster_lantondo_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "feat_butterfly_blade_dedication__frp1_",
+      "name": "Butterfly Blade Dedication",
+      "path": "resources/feat_butterfly_blade_dedication_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_effortless_reach__frp2_",
+      "name": "Effortless Reach",
+      "path": "resources/feat_effortless_reach_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_dance_of_intercession__frp3_",
+      "name": "Dance of Intercession",
+      "path": "resources/feat_dance_of_intercession_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "muckish_creep__frp1_",
+      "name": "Muckish Creep",
+      "path": "resources/monster_muckish_creep_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "feat_sense_ki__frp2_",
+      "name": "Sense Ki",
+      "path": "resources/feat_sense_ki_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_disrupting_strikes__frp1_",
+      "name": "Disrupting Strikes",
+      "path": "resources/feat_disrupting_strikes_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_mastermind_s_eye__frp1_",
+      "name": "Mastermind's Eye",
+      "path": "resources/feat_mastermind_s_eye_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "berberoka__frp1_",
+      "name": "Berberoka",
+      "path": "resources/monster_berberoka_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "feat_syu_tak_nwa_s_skillful_tresses__frp1_",
+      "name": "Syu Tak-nwa's Skillful Tresses",
+      "path": "resources/feat_syu_tak_nwa_s_skillful_tresses_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "yoh_souran__frp3_",
+      "name": "Yoh Souran",
+      "path": "resources/monster_yoh_souran_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "cloudsplitter__frp3_",
+      "name": "Cloudsplitter",
+      "path": "resources/monster_cloudsplitter_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "watchtower_shadow__frp1_",
+      "name": "Watchtower Shadow",
+      "path": "resources/monster_watchtower_shadow_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "mafika_ayuwari__frp2_",
+      "name": "Mafika Ayuwari",
+      "path": "resources/monster_mafika_ayuwari_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "abadars_avenger__frp0_",
+      "name": "Abadar's Avenger",
+      "path": "resources/background_abadar_s_avenger_frp0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "anugobu_wondercrafter__frp1_",
+      "name": "Anugobu Wondercrafter",
+      "path": "resources/monster_anugobu_wondercrafter_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "umbasi__frp2_",
+      "name": "Umbasi",
+      "path": "resources/monster_umbasi_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "feat_syu_tak_nwa_s_deadly_hair__frp1_",
+      "name": "Syu Tak-nwa's Deadly Hair",
+      "path": "resources/feat_syu_tak_nwa_s_deadly_hair_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "moderate_swapping_stone__frp1_",
+      "name": "Moderate Swapping Stone",
+      "path": "resources/item_moderate_swapping_stone_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:33.870177+00:00"
+    },
+    {
+      "id": "watchtower_wraith__frp1_",
+      "name": "Watchtower Wraith",
+      "path": "resources/monster_watchtower_wraith_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "syu_tak_nwa__frp2_",
+      "name": "Syu Tak-nwa",
+      "path": "resources/monster_syu_tak_nwa_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "feat_vivacious_afterimage__frp3_",
+      "name": "Vivacious Afterimage",
+      "path": "resources/feat_vivacious_afterimage_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_all_the_time_in_the_world__frp3_",
+      "name": "All the Time in The World",
+      "path": "resources/feat_all_the_time_in_the_world_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_menacing_prowess__frp2_",
+      "name": "Menacing Prowess",
+      "path": "resources/feat_menacing_prowess_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "kannitri__frp1_",
+      "name": "Kannitri",
+      "path": "resources/monster_kannitri_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "archery_specialist__frp1_",
+      "name": "Archery Specialist",
+      "path": "resources/monster_archery_specialist_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "tino_tung__frp2_",
+      "name": "Tino Tung",
+      "path": "resources/monster_tino_tung_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "major_swapping_stone__frp1_",
+      "name": "Major Swapping Stone",
+      "path": "resources/item_major_swapping_stone_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:33.870743+00:00"
+    },
+    {
+      "id": "cape_of_the_open_sky__frp2_",
+      "name": "Cape of the Open Sky",
+      "path": "resources/item_cape_of_the_open_sky_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:33.872435+00:00"
+    },
+    {
+      "id": "hantu_belian__frp1_",
+      "name": "Hantu Belian",
+      "path": "resources/monster_hantu_belian_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "frp2",
+      "name": "source_frp2",
+      "path": "resources/source_source_frp2.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "frp3",
+      "name": "source_frp3",
+      "path": "resources/source_source_frp3.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "watchtower_poltergeist__frp1_",
+      "name": "Watchtower Poltergeist",
+      "path": "resources/monster_watchtower_poltergeist_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "amihan__frp2_",
+      "name": "Amihan",
+      "path": "resources/monster_amihan_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "hantu_denai__frp1_",
+      "name": "Hantu Denai",
+      "path": "resources/monster_hantu_denai_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "feat_syu_tak_nwa_s_hexed_locks__frp1_",
+      "name": "Syu Tak-nwa's Hexed Locks",
+      "path": "resources/feat_syu_tak_nwa_s_hexed_locks_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "joon_seo__frp2_",
+      "name": "Joon-seo",
+      "path": "resources/monster_joon_seo_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "peng__frp2_",
+      "name": "Peng",
+      "path": "resources/monster_peng_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "planar_terra_cotta_squadron__frp1_",
+      "name": "Planar Terra-cotta Squadron",
+      "path": "resources/monster_planar_terra_cotta_squadron_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "feat_everdistant_defense__frp3_",
+      "name": "Everdistant Defense",
+      "path": "resources/feat_everdistant_defense_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "maalya__frp2_",
+      "name": "Maalya",
+      "path": "resources/monster_maalya_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "ghost_monk__frp1_",
+      "name": "Ghost Monk",
+      "path": "resources/monster_ghost_monk_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "planar_terra_cotta_soldier__frp1_",
+      "name": "Planar Terra-cotta Soldier",
+      "path": "resources/monster_planar_terra_cotta_soldier_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "feat_head_of_the_night_parade__frp3_",
+      "name": "Head of the Night Parade",
+      "path": "resources/feat_head_of_the_night_parade_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "tusk_and_fang_chain__frp2_",
+      "name": "Tusk And Fang Chain",
+      "path": "resources/item_tusk_and_fang_chain_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:33.873535+00:00"
+    },
+    {
+      "id": "portal_eater__frp2_",
+      "name": "Portal Eater",
+      "path": "resources/monster_portal_eater_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "lophiithu__frp3_",
+      "name": "Lophiithu",
+      "path": "resources/monster_lophiithu_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "ran_to__frp3_",
+      "name": "Ran-to",
+      "path": "resources/monster_ran_to_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "orochi__frp3_",
+      "name": "Orochi",
+      "path": "resources/monster_orochi_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "desecrated_guardian__frp3_",
+      "name": "Desecrated Guardian",
+      "path": "resources/monster_desecrated_guardian_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "undercover_contender__frp0_",
+      "name": "Undercover Contender",
+      "path": "resources/background_undercover_contender_frp0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "agile_warrior__frp1_",
+      "name": "Agile Warrior",
+      "path": "resources/monster_agile_warrior_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "elder_cauthooj__frp1_",
+      "name": "Elder Cauthooj",
+      "path": "resources/monster_elder_cauthooj_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "bul_gae__frp3_",
+      "name": "Bul-gae",
+      "path": "resources/monster_bul_gae_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "feat_sixth_pillar_mastery__frp2_",
+      "name": "Sixth Pillar Mastery",
+      "path": "resources/feat_sixth_pillar_mastery_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_jellyfish_stance__frp2_",
+      "name": "Jellyfish Stance",
+      "path": "resources/feat_jellyfish_stance_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_touch_focus__frp2_",
+      "name": "Touch Focus",
+      "path": "resources/feat_touch_focus_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "weapon_master__frp1_",
+      "name": "Weapon Master",
+      "path": "resources/monster_weapon_master_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "takatorra__frp1_",
+      "name": "Takatorra",
+      "path": "resources/monster_takatorra_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "feat_demon_s_hair__frp3_",
+      "name": "Demon's Hair",
+      "path": "resources/feat_demon_s_hair_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "minister_of_tumult__frp2_",
+      "name": "Minister of Tumult",
+      "path": "resources/monster_minister_of_tumult_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "grandfather_mantis__frp2_",
+      "name": "Grandfather Mantis",
+      "path": "resources/monster_grandfather_mantis_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "feat_scapegoat_parallel_self__frp3_",
+      "name": "Scapegoat Parallel Self",
+      "path": "resources/feat_scapegoat_parallel_self_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sthira__frp3_",
+      "name": "Sthira",
+      "path": "resources/monster_sthira_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "feat_sever_space__frp3_",
+      "name": "Sever Space",
+      "path": "resources/feat_sever_space_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "troff_frostknuckles__frp2_",
+      "name": "Troff Frostknuckles",
+      "path": "resources/monster_troff_frostknuckles_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "master_xun__frp2_",
+      "name": "Master Xun",
+      "path": "resources/monster_master_xun_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "jin_hae__frp3_",
+      "name": "Jin-hae",
+      "path": "resources/monster_jin_hae_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "feat_rope_mastery__frp2_",
+      "name": "Rope Mastery",
+      "path": "resources/feat_rope_mastery_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sixth_pillar__frp2_",
+      "name": "Sixth Pillar",
+      "path": "resources/archetype_sixth_pillar_frp2.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "syu_tak_nwa__frp1_",
+      "name": "Syu Tak-nwa",
+      "path": "resources/monster_syu_tak_nwa_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "feat_cross_the_threshold__frp1_",
+      "name": "Cross the Threshold",
+      "path": "resources/feat_cross_the_threshold_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "grave_spinosaurus__frp1_",
+      "name": "Grave Spinosaurus",
+      "path": "resources/monster_grave_spinosaurus_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "headbands_of_translocation__frp2_",
+      "name": "Headbands of Translocation",
+      "path": "resources/item_headbands_of_translocation_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:33.872692+00:00"
+    },
+    {
+      "id": "manananggal__frp1_",
+      "name": "Manananggal",
+      "path": "resources/monster_manananggal_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "hummingbird__frp2_",
+      "name": "Hummingbird",
+      "path": "resources/monster_hummingbird_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "feat_silent_sting__frp2_",
+      "name": "Silent Sting",
+      "path": "resources/feat_silent_sting_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "dromornis__frp1_",
+      "name": "Dromornis",
+      "path": "resources/monster_dromornis_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "juspix_rammel__frp2_",
+      "name": "Juspix Rammel",
+      "path": "resources/monster_juspix_rammel_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "rivka__frp2_",
+      "name": "Rivka",
+      "path": "resources/monster_rivka_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "rai_sho_disciple__frp3_",
+      "name": "Rai Sho Disciple",
+      "path": "resources/monster_rai_sho_disciple_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "blue_viper__frp3_",
+      "name": "Blue Viper",
+      "path": "resources/monster_blue_viper_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "razu__frp2_",
+      "name": "Razu",
+      "path": "resources/monster_razu_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "feat_plum_deluge__frp3_",
+      "name": "Plum Deluge",
+      "path": "resources/feat_plum_deluge_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "dread_roc__frp1_",
+      "name": "Dread Roc",
+      "path": "resources/monster_dread_roc_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "second_chance_champion__frp0_",
+      "name": "Second Chance Champion",
+      "path": "resources/background_second_chance_champion_frp0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "tino__frp1_",
+      "name": "Tino",
+      "path": "resources/monster_tino_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "phoenix_fighting_fan__frp1_",
+      "name": "Phoenix Fighting Fan",
+      "path": "resources/item_phoenix_fighting_fan_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:33.871148+00:00"
+    },
+    {
+      "id": "newcomer_in_need__frp0_",
+      "name": "Newcomer in Need",
+      "path": "resources/background_newcomer_in_need_frp0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_extradimensional_stash__frp3_",
+      "name": "Extradimensional Stash",
+      "path": "resources/feat_extradimensional_stash_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_entwined_energy_ki__frp1_",
+      "name": "Entwined Energy Ki",
+      "path": "resources/feat_entwined_energy_ki_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "tamikan__frp1_",
+      "name": "Tamikan",
+      "path": "resources/monster_tamikan_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "syndara_the_sculptor__frp3_",
+      "name": "Syndara the Sculptor",
+      "path": "resources/monster_syndara_the_sculptor_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "shino_hakusa__frp1_",
+      "name": "Shino Hakusa",
+      "path": "resources/monster_shino_hakusa_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "feat_butterfly_s_kiss__frp1_",
+      "name": "Butterfly's Kiss",
+      "path": "resources/feat_butterfly_s_kiss_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sixth_pillar_student__frp2_",
+      "name": "Sixth Pillar Student",
+      "path": "resources/monster_sixth_pillar_student_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "abbot_tsujon__frp3_",
+      "name": "Abbot Tsujon",
+      "path": "resources/monster_abbot_tsujon_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "phoenix_necklace__frp1_",
+      "name": "Phoenix Necklace",
+      "path": "resources/item_phoenix_necklace_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:33.871654+00:00"
+    },
+    {
+      "id": "laruhao__frp3_",
+      "name": "Laruhao",
+      "path": "resources/monster_laruhao_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "feat_ruby_resurrection__frp3_",
+      "name": "Ruby Resurrection",
+      "path": "resources/feat_ruby_resurrection_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "frp1",
+      "name": "source_frp1",
+      "path": "resources/source_source_frp1.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "frp0",
+      "name": "source_frp0",
+      "path": "resources/source_source_frp0.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "return_beacon__frp1_",
+      "name": "Return Beacon",
+      "path": "resources/spell_return_beacon_frp1.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_innocent_butterfly__frp1_",
+      "name": "Innocent Butterfly",
+      "path": "resources/feat_innocent_butterfly_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "caustic_monitor__frp1_",
+      "name": "Caustic Monitor",
+      "path": "resources/monster_caustic_monitor_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "canopy_elder__frp3_",
+      "name": "Canopy Elder",
+      "path": "resources/monster_canopy_elder_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "tyrannosaurus_imperator__frp1_",
+      "name": "Tyrannosaurus Imperator",
+      "path": "resources/monster_tyrannosaurus_imperator_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "mammoth_turtle__frp1_",
+      "name": "Mammoth Turtle",
+      "path": "resources/monster_mammoth_turtle_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "taiga_yai__frp2_",
+      "name": "Taiga Yai",
+      "path": "resources/monster_taiga_yai_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "ki_adept__frp1_",
+      "name": "Ki Adept",
+      "path": "resources/monster_ki_adept_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "sky_piercing_bow__frp2_",
+      "name": "Sky-piercing Bow",
+      "path": "resources/item_sky_piercing_bow_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:33.873064+00:00"
+    },
+    {
+      "id": "attention_addict__frp0_",
+      "name": "Attention Addict",
+      "path": "resources/background_attention_addict_frp0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "ji_yook__frp2_",
+      "name": "Ji-yook",
+      "path": "resources/monster_ji_yook_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "surjit_hamelan__frp2_",
+      "name": "Surjit Hamelan",
+      "path": "resources/monster_surjit_hamelan_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "hanas_hundreds__frp1_",
+      "name": "Hana's Hundreds",
+      "path": "resources/monster_hana_s_hundreds_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "gumiho__frp3_",
+      "name": "Gumiho",
+      "path": "resources/monster_gumiho_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "urnak_lostwind__frp2_",
+      "name": "Urnak Lostwind",
+      "path": "resources/monster_urnak_lostwind_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "rai_sho_postulant__frp3_",
+      "name": "Rai Sho Postulant",
+      "path": "resources/monster_rai_sho_postulant_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "aura_of_the_unremarkable__frp1_",
+      "name": "Aura of the Unremarkable",
+      "path": "resources/spell_aura_of_the_unremarkable_frp1.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "yabin_the_just__frp2_",
+      "name": "Yabin the Just",
+      "path": "resources/monster_yabin_the_just_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "phuthi__frp2_",
+      "name": "Phuthi",
+      "path": "resources/monster_phuthi_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "huldrin_skolsdottir__frp2_",
+      "name": "Huldrin Skolsdottir",
+      "path": "resources/monster_huldrin_skolsdottir_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "feat_ghost_eater_dedication__frp1_",
+      "name": "Ghost Eater Dedication",
+      "path": "resources/feat_ghost_eater_dedication_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "apricot_of_bestial_might__frp2_",
+      "name": "Apricot of Bestial Might",
+      "path": "resources/item_apricot_of_bestial_might_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:33.871947+00:00"
+    },
+    {
+      "id": "feat_worldsphere_gravity__frp3_",
+      "name": "Worldsphere Gravity",
+      "path": "resources/feat_worldsphere_gravity_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "butterfly_blade_warrior__frp1_",
+      "name": "Butterfly Blade Warrior",
+      "path": "resources/monster_butterfly_blade_warrior_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "feat_wronged_monk_s_wrath__frp1_",
+      "name": "Wronged Monk's Wrath",
+      "path": "resources/feat_wronged_monk_s_wrath_frp1.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "cleansing_flames__frp3_",
+      "name": "Cleansing Flames",
+      "path": "resources/spell_cleansing_flames_frp3.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "stormbreaker_fulu__frp2_",
+      "name": "Stormbreaker Fulu",
+      "path": "resources/item_stormbreaker_fulu_frp2.rpg",
+      "updated_at": "2026-04-20T18:19:33.873271+00:00"
+    },
+    {
+      "id": "mage_of_many_styles__frp1_",
+      "name": "Mage of Many Styles",
+      "path": "resources/monster_mage_of_many_styles_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "sanzuwu__frp3_",
+      "name": "Sanzuwu",
+      "path": "resources/monster_sanzuwu_frp3.rpg",
+      "updated_at": "2026-04-15T14:13:05.158241"
+    },
+    {
+      "id": "blue_viper__frp2_",
+      "name": "Blue Viper",
+      "path": "resources/monster_blue_viper_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "kas_xi_rai__frp2_",
+      "name": "Kas Xi Rai",
+      "path": "resources/monster_kas_xi_rai_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "provincial_jiang_shi__frp2_",
+      "name": "Provincial Jiang-shi",
+      "path": "resources/monster_provincial_jiang_shi_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "shadow_yai__frp2_",
+      "name": "Shadow Yai",
+      "path": "resources/monster_shadow_yai_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    },
+    {
+      "id": "old_man_statue__frp1_",
+      "name": "Old Man Statue",
+      "path": "resources/monster_old_man_statue_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "koto_zekora__frp1_",
+      "name": "Koto Zekora",
+      "path": "resources/monster_koto_zekora_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "feat_whirlwind_toss__frp3_",
+      "name": "Whirlwind Toss",
+      "path": "resources/feat_whirlwind_toss_frp3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ran_to__frp1_",
+      "name": "Ran-to",
+      "path": "resources/monster_ran_to_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "gomwai__frp1_",
+      "name": "Gomwai",
+      "path": "resources/monster_gomwai_frp1.rpg",
+      "updated_at": "2026-04-15T14:13:04.736933"
+    },
+    {
+      "id": "artus_rodrivan__frp2_",
+      "name": "Artus Rodrivan",
+      "path": "resources/monster_artus_rodrivan_frp2.rpg",
+      "updated_at": "2026-04-15T14:13:04.941000"
+    }
+  ]
+}
